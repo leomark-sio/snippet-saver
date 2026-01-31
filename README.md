@@ -107,11 +107,6 @@ Code-Snippet-Saver/
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
-## Contact
-
-- **Email**: [leomarksio386@gmail.com](mailto:leomarksio386@gmail.com)
-- **GitHub**: [@leomark-sio](https://github.com/leomark-sio)
-
 ---
 
 **Repository**: [https://github.com/leomark-sio/Code-Snippet-Saver](https://github.com/leomark-sio/Code-Snippet-Saver)
